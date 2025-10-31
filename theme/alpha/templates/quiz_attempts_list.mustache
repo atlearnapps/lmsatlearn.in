@@ -1,0 +1,153 @@
+<div class="quiz-list-container">
+    <form action="" method="get" class="quiz-filter-form">
+        <div class="row mb-4">
+            <div class="col-md-3">
+                <label>{{#str}}quizattempts, theme_alpha{{/str}}</label><br>
+                <label for="course-filter-select">{{#str}}courses{{/str}}</label>
+                <select name="courseid" id="course-filter-select" class="form-control" onchange="this.form.submit()">
+                    <option value="0">{{#str}}allcourses, theme_alpha{{/str}}</option>
+                    {{#courses}}
+                    <option value="{{id}}" {{#selected}}selected{{/selected}}>{{fullname}}</option>
+                    {{/courses}}
+                </select>
+            </div>
+            <div class="col-md-9">
+                <div class="d-flex justify-content-end align-items-center h-100 search-item">
+                    <div class="search-box mr-3">
+                        <div class="input-group">
+                            <input type="text"
+                                   class="form-control"
+                                   id="searchQuizzes"
+                                   name="search"
+                                   value="{{search}}"
+                                   placeholder="{{#str}}searchquizzes, theme_alpha{{/str}}">
+                            <input type="hidden" name="sort" value="{{sort}}">
+                            <input type="hidden" name="direction" value="{{direction}}">
+                            <div class="input-group-append">
+                                <button class="btn btn-outline-secondary" type="submit">
+                                    <i class="fa fa-search"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showing-info">
+                        {{#str}}showing, theme_alpha{{/str}} {{showing_start}}-{{showing_end}}
+                        {{#str}}of, theme_alpha{{/str}} {{total_attempts}} {{#str}}quizattempts, theme_alpha{{/str}}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <div class="table-responsive">
+        <table class="table table-hover quiz-table-custom">
+            <thead>
+                <tr>
+                    <th>Quiz</th>
+                    <th>Student Name</th>
+                    <th>Attempt Date</th>
+                    <th>Submitted</th>
+                    <th>Submission Due Date</th>
+                    <th>Grade</th>
+                    <th>Result</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{#attempts}}
+                {{#noattempt}}
+                <tr>
+                    <td colspan="8" class="text-center">{{noattempt}}</td>
+                </tr>
+                {{/noattempt}}
+                {{^noattempt}}
+                <tr>
+                    <td>
+                        <strong>{{quiz}}</strong><br>
+                        <span style="color:#888;">Course: <span style="color:#000;">{{coursename}}</span></span>
+                    </td>
+                    <td>{{student}}</td>
+                    <td>{{attemptdate}}</td>
+                    <td>{{submitted}}</td>
+                    <td>{{duedate}}</td>
+                    <td>{{grade}}</td>
+                    <td><span class="badge badge-{{resultcolor}}">{{result}}</span></td>
+                    <td>
+                        <a href="{{quizurl}}" class="btn custom-view-btn btn-sm mr-2"><i class="fa fa-eye view-button"></i></a>
+                    </td>
+                </tr>
+                {{/noattempt}}
+                {{/attempts}}
+                {{^attempts}}
+                <tr>
+                    <td colspan="8" class="text-center">{{noattemptmessage}}</td>
+                </tr>
+                {{/attempts}}
+            </tbody>
+        </table>
+    </div>
+    {{#pagination}}
+    <nav aria-label="Quiz list pagination" class="pagination-container mt-4">
+        <ul class="pagination justify-content-center">
+            {{#previousurl}}
+            <li class="page-item">
+                <a class="page-link" href="{{previousurl}}" aria-label="Previous">
+                    <span aria-hidden="true">&laquo;</span>
+                </a>
+            </li>
+            {{/previousurl}}
+            {{#pages}}
+                {{#current}}
+                <li class="page-item active">
+                    <span class="page-link">{{number}}</span>
+                </li>
+                {{/current}}
+                {{^current}}
+                <li class="page-item">
+                    <a class="page-link" href="{{url}}">{{number}}</a>
+                </li>
+                {{/current}}
+            {{/pages}}
+            {{#nexturl}}
+            <li class="page-item">
+                <a class="page-link" href="{{nexturl}}" aria-label="Next">
+                    <span aria-hidden="true">&raquo;</span>
+                </a>
+            </li>
+            {{/nexturl}}
+        </ul>
+    </nav>
+    {{/pagination}}
+    <style>
+        /* Use the same CSS as quiz_list.mustache for consistency */
+        .quiz-table-custom thead th {
+            background: #001a47ff;
+            color: #fff;
+            border: none;
+            font-weight: 600;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .quiz-table-custom td, .quiz-table-custom th {
+            vertical-align: middle;
+            text-align: center;
+        }
+        .custom-view-btn {
+            background: #ebebfcff;
+            color: #413eedff !important;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            padding: 0.4em 1.2em;
+            transition: box-shadow 0.2s;
+            box-shadow: 0 2px 8px rgba(106,130,251,0.08);
+        }
+        i.fa.fa-eye.view-button {
+            color: #413eedff !important;
+            margin: 3px;
+        }
+        .d-flex.justify-content-end.align-items-center.h-100.search-item {
+            margin-top: 34px;
+        }
+    </style>
+</div>

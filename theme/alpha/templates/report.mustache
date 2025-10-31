@@ -1,0 +1,33 @@
+{{> theme_alpha/head }}
+
+<body {{{ bodyattributes }}}>
+{{> core/local/toast/wrapper}}
+
+<div id="page-wrapper" class="d-print-block">
+    {{{ output.standard_top_of_body_html }}}
+    
+    {{> theme_alpha/navbar }}
+    {{#secondarymoremenu}}
+        {{> theme_alpha/nav-tabs }}
+    {{/secondarymoremenu}}
+
+    <div id="page" class="container-fluid">
+       
+        <div id="page-content" class="row">
+            <div id="region-main-box" class="col-12">
+                <section id="region-main">
+                    <div class="card">
+                        <div class="card-body">
+                            {{{ output.main_content }}}
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+    
+    {{> theme_alpha/footer }}
+</div>
+
+</body>
+</html>

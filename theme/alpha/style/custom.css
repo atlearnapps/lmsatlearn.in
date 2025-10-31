@@ -1,0 +1,435 @@
+.rui-course-card .rui-course-card-wrapper:after {
+    background-color: unset;
+ }
+.rui-course-card .rui-course-card-wrapper:before {
+    background: unset;
+    background-image: unset !important;
+}
+.mkcustom .rui-course-card-img-top {
+    margin: 0;
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+}
+.mkcustom .rui-course-card-body {
+    position: relative;
+    top: unset;
+    left: 0;
+    right: 0;
+    padding: 10px;
+    z-index: 3;
+}
+.mkcustom.rui-course-card {
+    padding: 0;
+    height: unset;
+    background-color: #fff;
+    /* background-color: #001b48; */
+    border-radius: 7px;
+    border: 1px solid #e1e0e4;
+    position: relative;
+    overflow: hidden;
+}
+.mkcustom .rui-course-card-title {
+    font-size: 20px;
+}
+
+.mkcustom .rui-course-card-title a {
+     color: #001b48;   
+}
+
+.mkcustom .rui-course-cat-badge {
+    color: #001b48;   
+}
+
+#region-main .rui-course-header {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #eeedef;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.subcategories.custom_categoreis {
+    display: grid;
+    flex-direction: column;
+    align-items: stretch;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+.subcategories.custom_categoreis .rui-categoryname {
+    flex-wrap: nowrap !important;
+    height: 80px;
+}
+
+@media (min-width: 1080px) {
+.subcategories.custom_categoreis .rui-categoryname .rui-category-link {
+        max-width: unset;
+        font-size: 20px;
+        line-height: 1.3;
+        display: block;
+        color: #001b48;
+    }
+}
+
+.rui-category-link:hover {
+    color: #001b48 !important;
+}
+
+#page-mod-quiz-report .main-content #tablecontainer .no-overflow {
+    overflow:auto !important;
+}
+
+#page-mod-quiz-report .main-content #tablecontainer .no-overflow #attempts thead {
+    top: unset;
+    z-index: unset;
+}
+
+.signupTabs .nav-column {
+    border-right: unset;
+}
+
+.signupTabs .nav-column .nav-item{
+    width: 50%;
+    text-align:center;
+    padding: 0;
+}
+
+
+.role-toggle {
+    display: flex;
+    background: linear-gradient(90deg, rgb(63, 61, 236) 0%, rgb(38, 37, 142) 95%);
+    border-radius: 9999px;
+    padding: 5px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.role-toggle input[type="radio"] {
+    display: none;
+}
+
+.role-toggle label {
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 9999px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+    background: transparent;
+    margin-bottom: 0;
+    width: 50%;
+    text-align: center;
+}
+
+.role-toggle input[type="radio"]:checked + label {
+    background: white;
+    color: #262692;
+}
+
+#page-enrol-index .main-content .info {
+    margin-top: 10px;
+    padding: 0 !important;
+    background-color: unset;
+}
+
+.calendarwrapper {
+    border: 1px solid;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+.maincalendar .controls {
+    margin-top: 0;
+}
+.calendar-controls {
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+    background: #f2f4ff;
+}
+.block .calendar-controls .current{
+    color: #000 !important;
+}
+#page-calendar-view .maincalendar .calendarmonth td {
+    height: unset;
+}
+
+ #nav-drawer {
+    background-color: #fff;
+
+}
+
+.rui-sidebar-nav-text {
+    color: #001b48;
+}
+.rui-sidebar-nav-item-link .rui-sidebar-nav-icon {
+    color: #001b48;
+}
+
+.rui-topbar-wrapper {
+    background-color: #fff;
+}
+
+.primary-navigation .navigation .nav-link {
+    color: #001a47;
+}
+
+.rui-topbar-special-btn {
+    color: #001a47;
+}
+.wrapper-course {
+    background-color: #fff;
+    margin-top: 25px;
+}
+
+.secondary-navigation {
+    background-color: #f7f8ff;
+}
+
+.rui-sidebar-nav-item-link.active {
+    background-color : rgb(0 26 71);
+}
+
+.rui-sidebar-nav-item-link.active .rui-sidebar-nav-icon {
+    color: #fff;
+}
+
+.rui-sidebar-nav-item-link.active .rui-sidebar-nav-text {
+    color: #fff;
+}
+
+.rui-sidebar-nav-item-link:hover {
+    background-color: #ebebfc;
+}
+
+#nav-drawer .rui-drawer-footer .rui-sidebar-nav-item-link .rui-sidebar-nav-icon, #nav-drawer .rui-drawer-footer .rui-sidebar-nav-item-link .rui-sidebar-nav-text {
+    color: #fff;
+} 
+/* Role toggle container */
+.login-role-toggle {
+    margin: 20px 0;
+    padding: 10px;
+}
+
+/* Button group styling */
+.login-role-toggle .btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* Hide the actual radio inputs */
+.login-role-toggle .btn-check {
+    position: absolute;
+    clip: rect(0, 0, 0, 0);
+    pointer-events: none;
+    opacity: 0;
+}
+.login-role-toggle {
+    display: flex;
+    background: linear-gradient(90deg, rgb(63, 61, 236) 0%, rgb(38, 37, 142) 95%);
+    border-radius: 9999px;
+    padding: 5px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.login-role-toggle .btn-group {
+    display: flex;
+    width: 100%;
+    gap: 0;
+}
+
+.login-role-toggle .btn-check {
+    display: none;
+}
+
+.login-role-toggle .btn-outline-primary {
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 9999px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+    background: transparent;
+    margin-bottom: 0;
+    width: 50%;
+    text-align: center;
+    border: none;
+}
+
+.login-role-toggle .btn-check:checked + .btn-outline-primary {
+    background: white;
+    color: #262692;
+    border-radius: 25px;
+}
+
+.login-role-toggle .btn-outline-primary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+    .login-role-toggle {
+        max-width: 100%;
+    }
+    
+    .login-role-toggle .btn-outline-primary {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+}
+@media (min-width: 500px) and (max-width: 1440px) {
+    .footer-right {
+      margin-left: 100px;
+    }
+  }
+  .card-body .d-flex.align-items-center.flex-wrap{
+    background-color: #f2f4ff;
+  }
+  .rui-cal-header.header.d-flex.flex-wrap{
+    background-color: #f2f4ff;
+  }
+  button.btn.btn-primary{
+    background: #fff;
+    color: #000 !important;
+    border:1px solid #e1e0e4 ;
+  }
+  input#id_saveanddisplay {
+    background: #ebebfc;
+    color: #4542ed !important;
+}
+input.btn.btn-primary{
+    background: #ebebfc;
+    color: #4542ed !important;
+}
+.nav-drawer-btn--closed.rui-tooltip--bottom {
+    color: #000 !important;
+}
+
+.fp-vb-details.rui-icon-no-margin.btn.btn-icon.btn-secondary:hover{
+    background-color: #ebebfc;
+    color: #3f3dec;
+}
+.fp-vb-tree.rui-icon-no-margin.btn.btn-icon.btn-secondary:hover{
+    background-color: #ebebfc;
+    color: #3f3dec;
+}
+span.badge-sq.badge-light {
+    background-color: #ebebfc;
+    color: #3f3dec;
+}
+.dropdown-menu .dropdown-item:hover {
+    background-color: #ebebfc !important;
+    color: #3f3dec !important;
+}
+a#collapsesections {
+    background-color: #ebebfc;
+    color: #3f3dec !important;
+}
+.btn.btn-secondary.collapseexpand.collapsemenu.collapsed {
+    background-color: #ebebfc;
+    color: #3f3dec !important;
+}
+.btn.btn-secondary.collapseexpand.collapsemenu {
+    background-color: #ebebfc;
+    color: #3f3dec !important;
+}
+#calendarviewdropdown{
+    background-color: #FFF;
+    border: 1px solid #e1e0e4;
+    color: #000 !important;
+}
+.dropdown-item a.active{
+    color: #FFF;
+    text-decoration: none;
+    background-color: #6E8AF5;
+}
+.current.mr-auto{
+    color: #000 !important;
+}
+.btn.btn-sm.btn-secondary.dropdown-toggle{
+    background-color: #FFF;
+    border: 1px solid #e1e0e4;
+    color: #000 !important;
+}
+.footer-link a.btn.btn-secondary{
+    background-color: #ebebfc;
+    color: #3f3dec !important;
+}
+input#id_submitbutton2:hover{
+    background-color: #ebebfc;
+    color: #3f3dec !important;
+    border: 1px solid #ebebfc ;
+}
+/* .dropdown-menu.dropdown-menu-left .dropdown-item {
+    color: #000 !important;
+} */
+button.local-mail-back-button.btn.btn-secondary.svelte-h5ths1  {
+    background-color: #ebebfc !important;
+    color: #3f3dec !important;
+}
+button.local-mail-action-label-button.btn.dropdown-toggle.svelte-1r4iigx.btn-secondary {
+    background-color: #ebebfc !important;
+    color: #3f3dec !important;
+}
+button.local-mail-delete-button.btn.btn-secondary{
+    background-color: #ebebfc !important;
+    color: #3f3dec !important;
+}
+button.local-mail-action-more-button.btn.dropdown-toggle.svelte-14se2dy.btn-secondary{
+    background-color: #ebebfc !important;
+    color: #3f3dec !important;
+}
+button.btn.btn-secondary {
+    background-color: #fff !important;
+    color: #000 !important;
+}
+button.btn.border-0.py-2.ml-auto.mr-2.mr-sm-0 {
+    background-color: #ebebfc !important;
+    color: #3f3dec !important;
+}
+/* .dropdown-menu.show .dropdown-item{
+    color: #000 !important;
+}
+.dropdown-menu.show .dropdown-item:hover{
+    background-color: #ebebfc !important;
+    color: #3f3dec !important;
+} */
+.local-mail-toolbar.px-2.py-3.bg-light.border-top.border-bottom.svelte-fc3ty8 {
+    background-color: #ebebfc !important;
+    color: #3f3dec !important;
+}
+.local-mail-draft-form-user-search-dropdown.dropdown-menu.p-0.w-100.svelte-1tbvkt9.show{
+    background-color: #ebebfc !important;
+    color: #3f3dec !important;
+}
+.card-text.content.calendarwrapper {
+    padding: 10px;
+}
+.local-invitation-nav-action {
+    margin-top: 8px;
+}
+.gradereport-row {
+    display: flex;
+    gap: 16px;
+    
+}
+.gradereport-row label {
+    font-weight: 500;
+    font-size: 1rem;
+    margin-top: 14px;
+    width: 105px;
+}
+.table-scroll-x {
+    overflow-x: auto;
+    width: 95%;
+  }
+  
+  .table-scroll-x table {
+    min-width: 900px; /* or whatever width fits your columns */
+    border-collapse: collapse;
+  }

@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: moodle-lms
+    env: docker
+    repo: https://github.com/your-username/moodle
+    branch: main
+    dockerfilePath: Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: DB_HOST
+        value: 127.0.0.1
+      - key: DB_PORT
+        value: 3306
+      - key: DB_NAME
+        value: lms_moodle_v1
+      - key: DB_USER
+        value: root
+      - key: DB_PASSWORD
+        value: %Monday123%
+      - key: MOODLE_URL
+        value: https://atlearn-lms/lms.atlearn.in
